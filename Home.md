@@ -15,6 +15,9 @@ One Credit Course : Microservices using GoLang
    > Downloaded the Docker Desktop and signed up in docker-hub website.
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/8c7f77b8-8b08-4be7-83dd-d7aa3efce201">
 
+3. Created a new file named 'micro' in Go extension and printed "Hello world " in the console.
+<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/09c32352-c2e8-4410-b84c-8969230cd7db">
+
 
 
 
