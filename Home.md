@@ -30,6 +30,10 @@ One Credit Course : Microservices using GoLang
 > department endpoint on web browser
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/23b50bdc-0496-456e-931d-d4a863ae03de">
 
+5. Created a new Docker Image under my rollno name 
+<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/f2dd8e88-2864-49d6-9527-798b0313610f">
+
+
 
 
 
