@@ -17,20 +17,19 @@ One Credit Course : Microservices using GoLang
 
 3. Created a new file named 'micro' in Go extension and printed "Hello world " in the console and created a new module as go mod init soargo/v/http.
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/09c32352-c2e8-4410-b84c-8969230cd7db">
-4. Created a simple HTTP Server Using GO and implemented 
+4. Created a simple HTTP Server Using GO and implemented hello world using endpoint "hello"
 
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/76459009-596c-40ae-8fb1-e8c6791a44a8">
-
+> created a endpoints
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/d6e4f57c-8b5f-473d-8fa9-d17ac6820646">
-
+> name endpoint on postman api
 
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/1b6aeb3a-6d64-4d51-8bab-ebab285d2300">
-
+> register number endpoint on postman api
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/21fefc81-a2ee-4985-85e0-bff74ed4dd94">
-
+> department endpoint on web browser
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/23b50bdc-0496-456e-931d-d4a863ae03de">
 
-<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/fa85c0b4-a8af-41cd-b83c-35d693b39ca6">
 
 
 
