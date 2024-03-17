@@ -38,6 +38,12 @@ One Credit Course : Microservices using GoLang
 
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/1a5d5f94-b5b8-4c8b-ac3f-36f289ed11fa">
 
+7. Pushed my multistaged image into my docker hub repository
+
+<img width="710" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/d00c5149-e378-4d10-aaff-2de5e55b51b5">
+<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/3771c413-4d98-443d-98b1-ceac1e8c0af1">
+
+
 
 
 
