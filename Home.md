@@ -12,6 +12,10 @@ One Credit Course : Microservices using GoLang
 
    > Installed Postman for creating Rest API to build my Microservices.
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/13f69069-dbca-4484-bc7b-f233756ef900">
+   > Downloaded the Docker Desktop and signed up in docker-hub website.
+<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/8c7f77b8-8b08-4be7-83dd-d7aa3efce201">
+
+
 
 
  
