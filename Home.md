@@ -34,6 +34,12 @@ One Credit Course : Microservices using GoLang
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/f2dd8e88-2864-49d6-9527-798b0313610f">
 
 
+6. Modified my image into multistage to decrease the size
+
+<img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/1a5d5f94-b5b8-4c8b-ac3f-36f289ed11fa">
+
+
+
 
 
 
