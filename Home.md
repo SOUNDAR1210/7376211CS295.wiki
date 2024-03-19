@@ -20,6 +20,10 @@ One Credit Course : Microservices using GoLang
 4. Created a simple HTTP Server Using GO and implemented hello world using endpoint "hello"
 
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/76459009-596c-40ae-8fb1-e8c6791a44a8">
+> created a module and called my main.go from the module
+<img width="960" alt="module" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/5ca3c65e-b74b-4bf4-b7f4-839b932034a9">
+
+
  > created a endpoints
 <img width="960" alt="image" src="https://github.com/SOUNDAR1210/7376211CS295/assets/142380667/d6e4f57c-8b5f-473d-8fa9-d17ac6820646">
  > name endpoint on postman api
